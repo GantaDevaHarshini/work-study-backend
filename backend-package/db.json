@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": "student",
+      "password": "1234",
+      "role": "student",
+      "name": "Student User"
+    },
+    {
+      "id": "admin",
+      "password": "1234",
+      "role": "admin",
+      "name": "Admin User"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-1",
+      "title": "Library Assistant",
+      "department": "Library",
+      "hours": "10 hrs/week"
+    }
+  ],
+  "applications": [],
+  "workHours": [],
+  "feedback": []
+}
